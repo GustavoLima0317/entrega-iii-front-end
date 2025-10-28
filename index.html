@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrega III – Interatividade e Funcionalidades</title>
+  <meta name="description" content="SPA básica com templates JS, DOM, validação e localStorage.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container navbar" role="navigation">
+      <div class="brand">
+        <div class="brand__logo">FX</div>
+        <span class="brand__name">Front‑End – SPA</span>
+      </div>
+      <div class="nav">
+        <input type="checkbox" id="nav-toggle" aria-hidden="true">
+        <label for="nav-toggle" class="hamburger" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </label>
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#/home">Início</a></li>
+          <li><a class="nav__link" href="#/projetos">Projetos</a></li>
+          <li><a class="nav__link" href="#/contato">Contato</a></li>
+          <li><a class="nav__link" href="#/sobre">Sobre</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Entrega III – Interatividade e Funcionalidades • SPA + Templates + Validação + localStorage</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
